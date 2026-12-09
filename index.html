@@ -1,0 +1,372 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Строим дома24 — загородные дома в Красноярске</title><link rel="icon" href="data:,"><link rel="stylesheet" href="styles.css"><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/lenis@1.3.11/dist/lenis.css"></head>
+<body><svg class="noise" aria-hidden="true"><filter id="grain"><feTurbulence type="fractalNoise" baseFrequency=".8" numOctaves="3" stitchTiles="stitch"/></filter><rect width="100%" height="100%" filter="url(#grain)"/></svg>
+<header id="top"><a class="brand" href="#hero"><i class="mark" aria-hidden="true"></i><span>Строим дома<b>24</b></span></a><div class="contact"><a href="https://yandex.ru/maps/?text=Красноярск%20Мате%20Залки%2010г"><i data-lucide="map-pin"></i>ул. Мате Залки, 10г</a><span><i data-lucide="clock-3"></i>Ежедневно 09:00–19:00</span></div><a class="cta" href="#calc">Рассчитать дом <i data-lucide="arrow-down-right"></i></a></header>
+<main><section id="hero" aria-label="Загородные дома"><div class="stage"><div class="copy"><div class="eyeline">Загородные дома · Красноярск</div><h1>Свет<br><em>изнутри.</em></h1><p>Панорамное стекло, металл и тёплый свет под единой линией кровли.</p></div><div class="view" role="img" aria-label="Объёмный макет барнхауса с остеклённым фасадом и террасой"><small id="caption">Барнхаус / 3D</small></div></div>
+<section class="calc" id="calc" aria-labelledby="calc-title"><h2 id="calc-title">Экспресс-расчёт</h2><div class="controls"><fieldset><legend>Тип строения</legend><div class="types"><label><input type="radio" name="type" value="home" checked><span>Дом</span></label><label><input type="radio" name="type" value="bath"><span>Баня</span></label><label><input type="radio" name="type" value="cottage"><span>Коттедж</span></label></div></fieldset><div class="size"><label for="area">Площадь <output id="meters" for="area">120 м²</output></label><input id="area" type="range" min="40" max="250" value="120"><div class="limits"><span>40 м²</span><span>250 м²</span></div></div><div class="summary"><small>Ориентировочная стоимость</small><output class="price" id="price" for="area">7 200 000 ₽</output><p id="basis">Условная ставка 60 000 ₽/м²</p></div></div></section></section>
+<section class="block services" id="services" aria-labelledby="services-title">
+  <div class="eyeline">Услуги</div>
+  <h2 id="services-title">От фундамента до кровли</h2>
+  <p class="section-lead">Выберите направление, чтобы понять состав работ. Стоимость уточняется после расчёта проекта.</p>
+  <div class="bento">
+    <article class="service"><i data-lucide="house"></i><h3>Дома и коттеджи</h3><p>Загородный дом с планировкой под семью. В расчёт можно заложить панорамное остекление и террасу.</p><span class="service-price">от 60 000 ₽/м²</span></article>
+    <article class="service"><i data-lucide="flame"></i><h3>Бани под ключ</h3><p>Парная, моечная и комната отдыха. Учитываем расположение печи, дымохода и вентиляции.</p><span class="service-price">от 48 000 ₽/м²</span></article>
+    <article class="service"><i data-lucide="layers-3"></i><h3>Монолитные фундаменты</h3><p>Выбор между плитой и лентой с учётом грунта, нагрузок и ввода коммуникаций.</p><span class="service-price">от 6 500 ₽/м²</span></article>
+    <article class="service"><i data-lucide="warehouse"></i><h3>Капитальные гаражи</h3><p>Отдельные гаражи с местом под хранение и мастерскую. Размеры ворот закладываются в проект.</p><span class="service-price">от 35 000 ₽/м²</span></article>
+  </div>
+  <p class="rate-note">Ставки условные и показывают порядок расчёта.</p>
+</section>
+<section class="block engineering" id="estimate" aria-labelledby="estimate-title">
+  <div class="eyeline">Смета</div>
+  <h2 id="estimate-title">Соберите комплектацию</h2>
+  <p class="section-lead">Выберите конструкцию, фундамент и объём работ. Смета обновится сразу.</p>
+  <form id="estimate-form" class="estimate-grid">
+    <div class="estimate-options panel">
+      <label>Технология<select name="technology"><option value="58000">Газобетон</option><option value="52000">Брус</option><option value="44000">Каркас</option></select></label>
+      <div class="size"><label for="estimate-area">Площадь <output id="estimate-meters" for="estimate-area">120 м²</output></label><input id="estimate-area" name="area" type="range" min="40" max="250" value="120"><div class="limits"><span>40 м²</span><span>250 м²</span></div></div>
+      <label>Фундамент<select name="foundation"><option value="8500">Монолитная плита</option><option value="6500">Ленточный фундамент</option><option value="0">Уже есть</option></select></label>
+      <label>Комплектация<select name="package"><option value="0">Тёплый контур</option><option value="18500">Под ключ</option></select></label>
+      <p class="rate-note">В тёплый контур входят стены, утепление, кровля, окна и наружные двери. В расчёте «Под ключ» добавлены инженерия и отделка.</p>
+    </div>
+    <div class="estimate-result panel">
+      <div class="eyeline">Ориентировочный итог</div>
+      <output id="estimate-total" class="price">7 980 000 ₽</output>
+      <dl class="breakdown"><div><dt>Тёплый контур</dt><dd id="structure-cost">6 960 000 ₽</dd></div><div><dt>Фундамент</dt><dd id="foundation-cost">1 020 000 ₽</dd></div><div><dt>Инженерия и отделка</dt><dd id="finish-cost">0 ₽</dd></div></dl>
+      <label>Имя<input name="customer" autocomplete="name" required maxlength="80" placeholder="Как к вам обращаться"></label>
+      <label>Телефон<input name="phone" type="tel" autocomplete="tel" required maxlength="24" pattern="[+0-9\s\(\)\-]{7,24}" placeholder="+7"></label>
+      <button type="submit" class="cta">Сохранить заявку <i data-lucide="arrow-down-to-line"></i></button>
+      <p class="rate-note">Файл со сметой и контактами сохранится на вашем устройстве.</p>
+      <p class="notice" id="form-status" role="status"></p>
+    </div>
+  </form>
+</section>
+<section class="block process" id="process" aria-labelledby="process-title">
+  <div class="eyeline">Этапы работы</div>
+  <h2 id="process-title">Как строится ваш дом</h2>
+  <ol class="steps">
+    <li><h3>Знакомство</h3><p>Обсуждаем участок, планировку, бюджет и сроки.</p></li>
+    <li><h3>Проект и смета</h3><p>Согласуем конструкцию, комплектацию и перечень работ.</p></li>
+    <li><h3>Договор</h3><p>Фиксируем цену согласованного объёма работ и график строительства в договоре.</p></li>
+    <li><h3>Стройка и сдача</h3><p>Ведём работы по этапам. При сдаче вместе проверяем результат.</p></li>
+  </ol>
+</section>
+<footer class="block footer" id="contacts">
+  <a class="brand" href="#top"><i class="mark" aria-hidden="true"></i><span>Строим дома<b>24</b></span></a>
+  <address><a href="https://yandex.ru/maps/?text=Красноярск%20Мате%20Залки%2010г"><i data-lucide="map-pin"></i>Красноярск, ул. Мате Залки, 10г</a><span><i data-lucide="clock-3"></i>Ежедневно 09:00–19:00</span><a href="tel:+79232752229"><i data-lucide="phone"></i>+7 923 275-22-29</a></address>
+  <a class="back-top" href="#top">Наверх <i data-lucide="arrow-up"></i></a>
+</footer>
+</main>
+<script>
+const rates={home:60000,bath:48000,cottage:76000};
+const format=new Intl.NumberFormat('ru-RU');
+function updateEstimate(){
+ const area=document.querySelector('#area').valueAsNumber;
+ const rate=rates[document.querySelector('[name=type]:checked').value];
+ document.querySelector('#meters').value=area+' м²';
+ document.querySelector('#price').value=format.format(area*rate)+' ₽';
+ document.querySelector('#basis').textContent='Условная ставка '+format.format(rate)+' ₽/м²';
+}
+document.querySelector('#calc').addEventListener('input',updateEstimate);
+const widthScale = area => 1 + (area - 120) / 220;
+const models = {
+  home: { title:'Барнхаус', width:12, depth:10 },
+  bath: { title:'Баня', width:8, depth:7 },
+  cottage: { title:'Коттедж', width:13, depth:10 }
+};
+const areaSlider = document.querySelector('#area');
+const selectedType = () => document.querySelector('[name=type]:checked').value;
+function updateCaption(){
+ const model=models[selectedType()];
+ const width=format.format(Number((widthScale(areaSlider.valueAsNumber)*model.width).toFixed(1)));
+ document.querySelector('#caption').textContent=model.title+' • '+width+' × '+model.depth+' м';
+ document.querySelector('.view').setAttribute('aria-label','Объёмный макет. '+document.querySelector('#caption').textContent);
+}
+document.querySelector('#calc').addEventListener('input',updateCaption);
+updateCaption();
+
+const estimateForm=document.querySelector('#estimate-form');
+const money=value=>format.format(value)+' ₽';
+function updateEngineering(){
+ const {technology,area,foundation,package:finish}=estimateForm.elements;
+ const costs=[technology,foundation,finish].map(control=>Number(control.value)*area.valueAsNumber);
+ const total=costs.reduce((sum,cost)=>sum+cost,0);
+ document.querySelector('#estimate-meters').value=area.value+' м²';
+ ['structure','foundation','finish'].forEach((id,i)=>document.querySelector('#'+id+'-cost').textContent=money(costs[i]));
+ document.querySelector('#estimate-total').value=money(total);
+ return total;
+}
+estimateForm.addEventListener('input',()=>{
+ document.querySelector('#form-status').textContent='';
+ updateEngineering();
+});
+updateEngineering();
+estimateForm.addEventListener('submit',event=>{
+ event.preventDefault();
+ const {customer,phone,technology,area,foundation,package:finish}=estimateForm.elements;
+ if(!customer.value.trim()||phone.value.replace(/\D/g,'').length<10){
+  document.querySelector('#form-status').textContent='Укажите имя и введите телефон минимум из 10 цифр.';
+  return;
+ }
+ const label=control=>control.selectedOptions[0].textContent;
+ const content=[
+  'Строим дома24 · Запрос на расчёт', 'Имя: '+customer.value.trim(), 'Телефон: '+phone.value.trim(),
+  'Площадь: '+area.value+' м²', 'Технология: '+label(technology), 'Фундамент: '+label(foundation),
+  'Комплектация: '+label(finish), 'Ориентировочная стоимость: '+money(updateEngineering()),
+  'Адрес компании: Красноярск, ул. Мате Залки, 10г'
+ ].join('\r\n');
+ const url=URL.createObjectURL(new Blob(['\uFEFF',content],{type:'text/plain;charset=utf-8'}));
+ const download=document.createElement('a');
+ download.href=url;
+ download.download='Заявка-Строим-дома24.txt';
+ download.click();
+ setTimeout(()=>URL.revokeObjectURL(url),30000);
+ document.querySelector('#form-status').textContent='Файл заявки подготовлен. Его можно передать компании вместе со сметой.';
+});
+
+</script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/split-type@0.3.4/umd/index.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.3.11/dist/lenis.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/lucide@0.468.0/dist/umd/lucide.min.js"></script>
+<script>
+window.lucide?.createIcons();
+const calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+if(!calm&&matchMedia('(hover:hover) and (pointer:fine)').matches){
+ for(const card of document.querySelectorAll('.service')){
+  card.addEventListener('pointermove',event=>{
+   const rect=card.getBoundingClientRect();
+   card.style.setProperty('--rx',((.5-(event.clientY-rect.top)/rect.height)*5)+'deg');
+   card.style.setProperty('--ry',(((event.clientX-rect.left)/rect.width-.5)*5)+'deg');
+  });
+  card.addEventListener('pointerleave',()=>{
+   card.style.removeProperty('--rx');
+   card.style.removeProperty('--ry');
+  });
+ }
+}
+
+if(!calm){
+ if(window.Lenis)new Lenis({autoRaf:true,anchors:true});
+ if(window.gsap&&window.SplitType){
+ document.fonts.ready.then(()=>{
+ const split=new SplitType('h1',{types:'lines',tagName:'span'});
+ gsap.from(split.lines,{yPercent:40,opacity:0,stagger:.14,duration:1.05,ease:'power3.out',onComplete:()=>split.revert()});
+ });
+ const cta=document.querySelector('.cta');
+ const x=gsap.quickTo(cta,'x',{duration:.35}),y=gsap.quickTo(cta,'y',{duration:.35});
+ cta.addEventListener('pointermove',e=>{if(e.pointerType!=='mouse')return;const r=cta.getBoundingClientRect();x((e.clientX-r.left-r.width/2)*.16);y((e.clientY-r.top-r.height/2)*.18)});
+ cta.addEventListener('pointerleave',()=>{x(0);y(0)});
+ }
+}
+document.querySelector('.cta').addEventListener('click',()=>document.querySelector('[name=type]:checked').focus({preventScroll:true}));
+</script>
+<script type="module">
+const mount=document.querySelector('.view');
+try{
+const T=await import('https://cdn.jsdelivr.net/npm/three@0.180.0/build/three.module.js');
+const renderer=new T.WebGLRenderer({alpha:true,antialias:true});
+renderer.setPixelRatio(Math.min(devicePixelRatio,2));
+renderer.shadowMap.enabled=true;
+renderer.shadowMap.type=T.PCFSoftShadowMap;
+renderer.toneMapping=T.ACESFilmicToneMapping;
+mount.prepend(renderer.domElement);
+const scene=new T.Scene(), camera=new T.OrthographicCamera(-9,9,6,-6,.1,100);
+const buildings={};
+let layer;
+let building;
+function nextLayer(){
+ layer=new T.Group();
+ building.add(layer);
+}
+function beginModel(type){
+ building=new T.Group();
+ buildings[type]=building;
+ scene.add(building);
+ nextLayer();
+}
+function addBulb(x,y,z,intensity){
+ const bulb=new T.PointLight(0xffa44b,intensity,6);
+ bulb.position.set(x,y,z);
+ layer.add(bulb);
+}
+beginModel('home');
+const mat=(color,metalness=0)=>new T.MeshStandardMaterial({color,metalness,roughness:.53});
+const zinc=mat(0x384650,.42), seam=mat(0x697681,.5), frame=mat(0x192025,.38);
+const concrete=mat(0x697075),wood=mat(0x98603c), linen=mat(0xd5bca1);
+const lamp=new T.MeshStandardMaterial({color:0xe5a93c,emissive:0xffac48,emissiveIntensity:2.1});
+const glass=new T.MeshPhysicalMaterial({color:0xadd4df,transparent:true,opacity:.16,metalness:.25,roughness:.1,depthWrite:false});
+function box(w,h,d,x,y,z,m){
+ const mesh=new T.Mesh(new T.BoxGeometry(w,h,d),m);mesh.position.set(x,y,z);
+ mesh.castShadow=m!==glass;mesh.receiveShadow=true;layer.add(mesh);return mesh;
+}
+// Deck and low concrete foundation. The glazed long facade faces +Z.
+box(10.8,.32,6.4,0,.16,.45,concrete);
+box(10.5,.12,6.1,0,.38,.45,wood);
+for(let n=0;n<40;n++)box(.018,.015,6.06,-5.1+n*.26,.448,.45,frame);
+nextLayer();
+box(9.2,.15,4.5,0,.5,-.25,concrete);
+box(9.2,2.65,.13,0,1.87,-2.45,wood);
+box(.14,2.65,4.4,-4.52,1.87,-.25,zinc);
+box(2.5,2.65,.18,-3.35,1.87,1.95,zinc);
+for(let i=0;i<22;i++)box(.042,2.64,.055,-4.55+i*.115,1.87,2.06,seam);
+box(6.68,2.54,.035,1.24,1.86,1.98,glass);
+box(.035,2.54,4.35,4.56,1.86,-.24,glass);
+for(const x of [-2.06,-.4,1.26,2.92,4.58])box(.075,2.68,.13,x,1.87,1.99,frame);
+for(const z of [-2.43,-.94,.52,1.99])box(.12,2.68,.075,4.55,1.87,z,frame);
+box(9.35,.14,4.56,0,3.18,-.25,wood);
+box(6.6,.035,.05,1.24,3.08,1.87,lamp);
+nextLayer();
+// Two pitched roof planes with raised standing seams and closed gables.
+const pitch=.47,half=2.62,ridge=4.49;
+for(const side of [-1,1]){
+ const z=-.25+side*half/2,y=ridge-half*Math.tan(pitch)/2;
+ box(9.9,.16,half/Math.cos(pitch),0,y,z,zinc).rotation.x=side*pitch;
+ for(let i=0;i<=26;i++)box(.037,.045,half/Math.cos(pitch),-4.88+i*.375,y+.1,z,seam).rotation.x=side*pitch;
+}
+const shape=new T.Shape();shape.moveTo(-2.2,0);shape.lineTo(2.2,0);shape.lineTo(0,1.15);shape.closePath();
+for(const side of [-1,1]){
+ const gable=new T.Mesh(new T.ExtrudeGeometry(shape,{depth:.1,bevelEnabled:false}),zinc);
+ gable.rotation.y=Math.PI/2;gable.position.set(side*4.53,3.22,-.25);layer.add(gable);
+}
+nextLayer();
+// Furnished rooms remain visible through the glass.
+box(.13,2.5,3.5,-.7,1.81,-.65,wood);
+box(2.65,.45,.82,2.08,.85,-1.44,linen);
+box(2.65,.52,.19,2.08,1.2,-1.78,linen);
+box(1.45,.11,.7,2.2,.91,.03,wood);box(.65,.32,.32,2.2,.71,.03,frame);
+for(const x of [-1.5,1.6,3.55]){
+ box(.025,.42,.025,x,2.91,-.7,frame);box(.44,.1,.44,x,2.65,-.7,lamp);
+ addBulb(x,2.42,-.35,30);
+}
+for(let n=0;n<2;n++)box(2.05,.13,.5,2.85,.22-n*.1,3.77+n*.39,concrete);
+function buildBath(){
+ beginModel('bath');
+ box(6.8,.32,5.2,0,.16,.4,concrete);
+ box(6.6,.12,5,0,.38,.4,wood);
+ for(let i=0;i<30;i++)box(.018,.012,4.98,-3.2+i*.22,.445,.4,frame);
+ nextLayer();
+ box(6,.14,3.6,0,.51,-.2,concrete);
+ box(6,2.65,.16,0,1.9,-1.93,wood);
+ for(const x of [-2.92,2.92])box(.16,2.65,3.6,x,1.9,-.2,zinc);
+ box(3.05,2.65,.17,-1.47,1.9,1.55,zinc);
+ for(let i=0;i<23;i++)box(.04,2.65,.035,-2.9+i*.13,1.9,1.64,seam);
+ nextLayer();
+ box(2.91,2.57,.04,1.49,1.9,1.55,glass);
+ for(const x of [.06,1.45,2.94])box(.07,2.65,.12,x,1.9,1.56,frame);
+ box(2.54,.14,.63,1.47,1.06,-1.34,wood);
+ box(2.54,.14,.57,1.47,.71,-.71,wood);
+ box(.53,.72,.62,.38,.94,.43,frame);
+ box(.49,.18,.53,.38,1.37,.43,concrete);
+ box(2.65,.04,.06,1.49,2.88,-1.53,lamp);
+ addBulb(1.45,2.55,-.8,25);
+ nextLayer();
+ box(6.4,.17,4.1,0,3.27,-.16,zinc).rotation.x=.09;
+ for(let i=0;i<18;i++)box(.035,.055,4.1,-3.05+i*.36,3.36,-.16,seam).rotation.x=.09;
+ box(.27,1.06,.27,-1.72,3.8,-.75,frame);
+ box(.42,.065,.42,-1.72,4.34,-.75,zinc);
+}
+function buildCottage(){
+ beginModel('cottage');
+ box(11,.32,6.4,0,.16,.45,concrete);
+ box(10.7,.12,6.13,0,.38,.45,wood);
+ for(let i=0;i<40;i++)box(.018,.015,6.06,-5.1+i*.26,.448,.45,frame);
+ nextLayer();
+ box(9.5,.16,4.7,0,.5,-.25,concrete);
+ box(9.5,5,.15,0,3.07,-2.56,wood);
+ box(.15,5,4.6,-4.68,3.07,-.25,zinc);
+ box(3.1,5,.16,-3.15,3.07,2.04,zinc);
+ for(let i=0;i<28;i++)box(.043,4.95,.05,-4.66+i*.111,3.07,2.13,seam);
+ nextLayer();
+ box(6.32,4.92,.043,1.56,3.07,2.05,glass);
+ box(.04,4.92,4.6,4.69,3.07,-.25,glass);
+ for(const x of [-1.54,0,1.55,3.1,4.7])box(.09,5.02,.12,x,3.07,2.05,frame);
+ for(const z of [-2.53,-1,.54,2.05])box(.12,5.02,.08,4.69,3.07,z,frame);
+ box(9.45,.09,.12,0,3,2.05,frame);
+ box(.12,.09,4.6,4.69,3,-.25,frame);
+ // The mezzanine leaves the glazed living room open to the roof.
+ box(4.85,.18,4.57,-2.25,3.05,-.25,wood);
+ box(4.58,.18,1.36,2.41,3.05,-1.87,wood);
+ box(4.5,.06,.08,2.41,3.98,-1.19,frame);
+ box(3.35,.18,1.44,-2.96,3.05,2.68,wood);
+ box(3.35,.83,.037,-2.96,3.57,3.35,glass);
+ box(3.35,.065,.075,-2.96,4,3.35,frame);
+ for(const x of [-4.61,-2.96,-1.3])box(.065,.93,.065,x,3.56,3.35,frame);
+ box(2.45,.52,.84,2.84,.85,-1.36,linen);
+ box(2.45,.52,.19,2.84,1.26,-1.68,linen);
+ for(let i=0;i<12;i++)box(.29,.17,.88,-3.2+i*.29,.53+i*.21,-1.55,wood);
+ for(const x of [-.8,1.58,3.46]){
+  box(.03,1.2,.03,x,4.83,.05,frame);
+  box(.38,.09,.38,x,4.18,.05,lamp);
+  addBulb(x,3.98,.12,29);
+ }
+ nextLayer();
+ addRoof(5.63,6.92,10.05,4.7);
+}
+function addRoof(wallTop,ridge,length,halfWidth){
+ for(const side of [-1,1]){
+  const z=-.25+side*half/2,y=ridge-half*Math.tan(pitch)/2;
+  box(length,.16,half/Math.cos(pitch),0,y,z,zinc).rotation.x=side*pitch;
+  for(let i=0;i<=26;i++)box(.037,.045,half/Math.cos(pitch),-length/2+.09+i*(length-.18)/26,y+.1,z,seam).rotation.x=side*pitch;
+ }
+ const gableShape=new T.Shape();
+ gableShape.moveTo(-2.29,0);gableShape.lineTo(2.29,0);gableShape.lineTo(0,ridge-wallTop);gableShape.closePath();
+ for(const side of [-1,1]){
+  const gable=new T.Mesh(new T.ExtrudeGeometry(gableShape,{depth:.1,bevelEnabled:false}),side===1?glass:zinc);
+  gable.rotation.y=Math.PI/2;gable.position.set(side*halfWidth,wallTop,-.25);layer.add(gable);
+ }
+}
+buildBath();
+buildCottage();
+let visibleType=selectedType();
+let assembly;
+const updateModelWidth=()=>{
+ for(const model of Object.values(buildings))model.scale.x=widthScale(areaSlider.valueAsNumber);
+ fitCamera();
+};
+const switchModel=()=>{
+ const nextType=selectedType();
+ if(nextType===visibleType)return;
+ assembly?.kill();
+ const outgoing=buildings[visibleType];
+ const incoming=buildings[nextType];
+ visibleType=nextType;
+ for(const model of Object.values(buildings)){
+  model.visible=model===outgoing;
+  for(const part of model.children)part.position.y=0;
+ }
+ if(calm||!window.gsap){
+  outgoing.visible=false;incoming.visible=true;queue();return;
+ }
+ assembly=gsap.timeline({onUpdate:queue});
+ assembly.to(outgoing.children.map(part=>part.position),{y:-7,duration:.25,stagger:.033,ease:'power2.in'});
+ assembly.call(()=>{outgoing.visible=false;incoming.visible=true});
+ assembly.fromTo(incoming.children.map(part=>part.position),{y:-7},{y:0,duration:.58,stagger:.082,ease:'back.out(1.42)',immediateRender:false});
+};
+document.querySelector('#calc').addEventListener('input',event=>{
+ if(event.target===areaSlider)updateModelWidth();
+ else if(event.target.name==='type')switchModel();
+});
+for(const [type,model] of Object.entries(buildings))model.visible=type===visibleType;
+
+scene.add(new T.HemisphereLight(0xc3dcf7,0x705344,1.25));
+const key=new T.DirectionalLight(0xe0eeff,3.6);key.position.set(-5,11,7);key.castShadow=true;
+Object.assign(key.shadow.camera,{left:-9,right:9,top:9,bottom:-9});key.shadow.mapSize.set(2048,2048);key.shadow.normalBias=.025;scene.add(key);
+const rim=new T.DirectionalLight(0x91b9e4,2.3);rim.position.set(6,4,-8);scene.add(rim);
+const floor=new T.Mesh(new T.PlaneGeometry(60,60),new T.ShadowMaterial({opacity:.43}));floor.rotation.x=-Math.PI/2;floor.receiveShadow=true;scene.add(floor);
+let desired=.55,angle=.55,elevation=.42,targetElevation=.42,frameId=0;
+function draw(){
+ frameId=0;angle+=(desired-angle)*.09;elevation+=(targetElevation-elevation)*.09;
+ camera.position.set(20*Math.sin(angle),2+20*elevation,20*Math.cos(angle));camera.lookAt(0,visibleType==="cottage"?2.8:2,0);renderer.render(scene,camera);
+ if(Math.abs(angle-desired)+Math.abs(elevation-targetElevation)>.0003)queue();
+}
+function queue(){if(!frameId)frameId=requestAnimationFrame(draw)}
+function fitCamera(){const w=mount.clientWidth,h=mount.clientHeight;const span=Math.max(7.2,13.6*Math.max(1,widthScale(areaSlider.valueAsNumber))*h/w);camera.top=span/2;camera.bottom=-span/2;camera.right=span*w/h/2;camera.left=-camera.right;camera.updateProjectionMatrix();renderer.setSize(w,h,false);queue()}
+new ResizeObserver(fitCamera).observe(mount);
+updateModelWidth();
+mount.addEventListener('pointermove',e=>{if(calm)return;const r=mount.getBoundingClientRect();desired=.55+(e.clientX-r.left-r.width/2)/r.width*.65;targetElevation=.42+(e.clientY-r.top-r.height/2)/r.height*.15;queue()});
+mount.addEventListener('pointerleave',()=>{desired=.55;targetElevation=.42;queue()});
+}catch(error){document.querySelector('#caption').textContent='3D-просмотр недоступен';console.warn('Архитектурная сцена:',error)}
+</script></body></html>
+
+
+
